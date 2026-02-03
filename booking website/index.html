@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Event Booking Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <h2>Event Booking Website</h2>
+
+    <form id="bookingForm">
+      <input type="text" id="name" placeholder=" Enter your Full Name">
+      <input type="email" id="email" placeholder=" Enter Email Address">
+
+      <select id="event">
+        <option value="">Select Event</option>
+        <option>Business Conference</option>
+        <option>Tech Workshop</option>
+        <option>Music Festival</option>
+      </select>
+
+      <input type="number" id="tickets" placeholder="Number of Tickets" min="1" value="1">
+      <button type="submit">Book Event</button>
+    </form>
+
+    <p id="message"></p>
+
+    <h3>Booked Events</h3>
+    <ul id="bookingList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
